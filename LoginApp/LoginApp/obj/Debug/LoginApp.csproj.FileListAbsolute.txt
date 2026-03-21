@@ -1,0 +1,10 @@
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\bin\Debug\LoginApp.exe.config
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\bin\Debug\LoginApp.exe
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\bin\Debug\LoginApp.pdb
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.csproj.AssemblyReference.cache
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.Form1.resources
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.Properties.Resources.resources
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.csproj.GenerateResource.cache
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.csproj.CoreCompileInputs.cache
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.exe
+F:\SE_Lab\Lab02_524K0008\LoginApp\LoginApp\obj\Debug\LoginApp.pdb
